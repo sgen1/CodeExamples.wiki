@@ -1,1 +1,1 @@
-Some code examples which I found on the Internet
+Some code examples
